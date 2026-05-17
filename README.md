@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi , I'm Saruda! 👋
 
-<!--
-**SarudaS/SarudaS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Web Frontend Developer & Tech Builder**
+Passionate about crafting responsive, intuitive user interfaces, while continuously exploring Data Science and expanding my knowledge in Network Systems & Security.
 
-Here are some ideas to get you started:
+### 🛠️ Technical Tools & Platforms
+- **Frontend & Core (Primary):** React, TypeScript, Tailwind CSS, JavaScript
+- **Backend & Scripts:** FastAPI, Python
+- **Database & Cloud Tools:** MongoDB, Git, Vercel, Render
+- **AI & IoT Implementations:** Vector Embeddings (Gemini AI), Isolation Forest (Machine Learning), ESP8266 & Blynk Platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Current Focus & Interests
+- 💻 Optimizing user experiences for AI-driven platforms (Check out my **Mercil** project!)
+- 📊 Deepening my skills in Data Analytics & Machine Learning models
+- 🌐 Exploring Networking concepts and Web Application Security
+- 🚀 Competing in Hackathons & Building Innovative Tech
